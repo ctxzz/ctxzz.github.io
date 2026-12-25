@@ -1,0 +1,28 @@
+---
+title: "医療機関サイバーインシデント対応におけるAIエージェント活用：評価フレームワークの開発と課題抽出"
+authors:
+- 舟山 慧
+- admin
+- 五島 聡
+- 藤本 晃司
+date: "2026-11-14T00:00:00+09:00"
+publishDate: "2026-11-14T00:00:00+09:00"
+publication_types: ["Domestic conference"]
+publication: "第46回医療情報学連合大会（第27回日本医療情報学会学術大会）"
+publication_short: "JCMI 2026"
+abstract: ""
+summary: "第46回医療情報学連合大会（第27回日本医療情報学会学術大会）"
+tags:
+- Conference paper
+- AI agent
+- Cybersecurity
+- Healthcare informatics
+categories:
+featured: false
+image:
+  caption: ''
+  focal_point: ""
+  preview_only: true
+projects: []
+slides: ""
+---
