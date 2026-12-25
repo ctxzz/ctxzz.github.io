@@ -24,6 +24,9 @@ tags:
 - Regional healthcare
 categories:
 featured: false
+links:
+  - name: 第28回日本骨粗鬆症学会
+    url: https://pub.confit.atlas.jp/ja/event/josteo2026
 image:
   caption: ''
   focal_point: ""

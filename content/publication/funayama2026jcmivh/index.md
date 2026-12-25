@@ -19,6 +19,11 @@ tags:
 - Healthcare informatics
 categories:
 featured: false
+links:
+  - name: 第46回医療情報学連合大会
+    url: https://www.jcmi46.org/
+  - name: 日程表・プログラム
+    url: https://www.jcmi46.org/program.html
 image:
   caption: ''
   focal_point: ""

@@ -26,3 +26,4 @@ Our presentation "Factors affecting the number of emergency dispatches in Hamama
 
 - 発表者：仲山 智士, 若味 紳太郎, 小俣 敦士, 齊藤 岳児
 - 関連発表：[官学連携で解明する浜松市における救急件数へ影響を与える因子と将来予測について](/publication/nakayama2026sympo/)
+- 大会サイト：[第34回全国救急隊員シンポジウム](https://34kumamoto99sympo.com/)

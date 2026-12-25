@@ -20,6 +20,9 @@ tags:
 - Immersive content
 categories:
 featured: false
+links:
+  - name: みんなのケア情報学会 第9回年次大会
+    url: https://sites.google.com/cihcd.jp/cihcd2026
 image:
   caption: ''
   focal_point: ""

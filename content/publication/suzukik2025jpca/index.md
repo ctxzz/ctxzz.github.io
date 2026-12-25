@@ -21,6 +21,9 @@ tags:
 - Primary care
 categories:
 featured: false
+links:
+  - name: 第16回日本プライマリ・ケア連合学会学術大会
+    url: https://plaza.umin.ac.jp/jpca2025/
 image:
   caption: ''
   focal_point: ""
