@@ -20,6 +20,9 @@ tags:
 - VR
 categories:
 featured: false
+links:
+  - name: 2026 IEEE 15th Global Conference on Consumer Electronics (GCCE 2026)
+    url: https://www.ieee-gcce.org/2026/
 image:
   caption: ''
   focal_point: ""

@@ -20,6 +20,11 @@ tags:
 - Patient eXperience
 categories:
 featured: false
+links:
+  - name: 第31回日本バーチャルリアリティ学会大会
+    url: https://conference.vrsj.org/ac2026/
+  - type: pdf
+    url: https://conference.vrsj.org/ac2026/program/doc/2E1-09.pdf
 image:
   caption: ''
   focal_point: ""
